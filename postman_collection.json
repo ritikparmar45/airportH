@@ -1,0 +1,112 @@
+{
+    "info": {
+        "_postman_id": "a82b8f8a-c852-4a0b-93f5-7f3c3a033c4f",
+        "name": "Airport Ride Pooling API",
+        "description": "Requests for testing the Smart Airport Ride Pooling Backend",
+        "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+    },
+    "item": [
+        {
+            "name": "Create User",
+            "request": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                    "mode": "raw",
+                    "raw": "{\n    \"name\": \"Ritik Parmar\",\n    \"phone\": \"9876543210\",\n    \"rating\": 5.0\n}",
+                    "options": {
+                        "raw": {
+                            "language": "json"
+                        }
+                    }
+                },
+                "url": {
+                    "raw": "http://localhost:5000/api/users",
+                    "protocol": "http",
+                    "host": [
+                        "localhost"
+                    ],
+                    "port": "5000",
+                    "path": [
+                        "api",
+                        "users"
+                    ]
+                }
+            },
+            "response": []
+        },
+        {
+            "name": "Get Available Cabs",
+            "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                    "raw": "http://localhost:5000/api/cabs/available",
+                    "protocol": "http",
+                    "host": [
+                        "localhost"
+                    ],
+                    "port": "5000",
+                    "path": [
+                        "api",
+                        "cabs",
+                        "available"
+                    ]
+                }
+            },
+            "response": []
+        },
+        {
+            "name": "Request Ride",
+            "request": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                    "mode": "raw",
+                    "raw": "{\n    \"userId\": \"65cc4a...\",\n    \"dropLocation\": {\n        \"name\": \"Sector 62, Noida\",\n        \"coordinates\": {\n            \"type\": \"Point\",\n            \"coordinates\": [77.3673, 28.6219]\n        }\n    },\n    \"luggageCount\": 1,\n    \"seatRequired\": 1,\n    \"maxDetourTolerance\": 5\n}",
+                    "options": {
+                        "raw": {
+                            "language": "json"
+                        }
+                    }
+                },
+                "url": {
+                    "raw": "http://localhost:5000/api/rides/request",
+                    "protocol": "http",
+                    "host": [
+                        "localhost"
+                    ],
+                    "port": "5000",
+                    "path": [
+                        "api",
+                        "rides",
+                        "request"
+                    ]
+                }
+            },
+            "response": []
+        },
+        {
+            "name": "Get Group Details",
+            "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                    "raw": "http://localhost:5000/api/rides/group/65cc4b...",
+                    "protocol": "http",
+                    "host": [
+                        "localhost"
+                    ],
+                    "port": "5000",
+                    "path": [
+                        "api",
+                        "rides",
+                        "group",
+                        "65cc4b..."
+                    ]
+                }
+            },
+            "response": []
+        }
+    ]
+}

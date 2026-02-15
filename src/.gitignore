@@ -1,0 +1,8 @@
+# Sensitive files that might accidentally be placed in src
+.env
+.env.*
+*.log
+
+# Build artifacts (if any)
+dist/
+build/
